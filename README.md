@@ -1,0 +1,2 @@
+# ocr
+for ocr mac
